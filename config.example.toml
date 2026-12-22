@@ -1,0 +1,16 @@
+# Copy to .codex/config.toml in a trusted Codex project.
+
+# Set the model's reasoning effort.
+model_reasoning_effort = "medium"
+
+# Let Codex request approval for commands that need it.
+approval_policy = "on-request"
+
+# Allow sandboxed commands to write within the workspace.
+sandbox_mode = "workspace-write"
+
+# Launch the local MCP server over stdio.
+[mcp_servers.wordcount]
+command = "python3"
+# Replace this placeholder with the absolute path to the script.
+args = ["/absolute/path/to/wordcount_mcp.py"]
