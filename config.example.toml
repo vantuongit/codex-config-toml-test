@@ -14,3 +14,7 @@ sandbox_mode = "workspace-write"
 command = "python3"
 # Replace this placeholder with the absolute path to the script.
 args = ["/absolute/path/to/wordcount_mcp.py"]
+
+# Without this setting, codex exec cancelled the tool call because interactive approval is unavailable in exec mode. Use approve only for tools you trust.
+# [mcp_servers.wordcount.tools.count_words]
+# approval_mode = "approve"

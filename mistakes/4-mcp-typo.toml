@@ -1,0 +1,5 @@
+# Codex 0.179.0 printed:
+# Error loading config.toml: invalid transport in mcp_servers.wordcount
+[mcp_servers.wordcount]
+comand = "python3"
+args = ["/absolute/path/to/wordcount_mcp.py"]

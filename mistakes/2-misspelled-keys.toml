@@ -1,0 +1,5 @@
+# Codex 0.179.0 printed this warning after the turn started, followed by the two key names:
+# Codex is ignoring 2 unrecognized configuration settings
+approval_polcy = "never"
+model_reasoning_efort = "low"
+sandbox_mode = "read-only"

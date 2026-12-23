@@ -1,0 +1,3 @@
+# Codex 0.179.0 printed `reasoning effort: extreme`, then returned HTTP 400:
+# Invalid value: 'extreme'. Supported values are: 'none', 'minimal', 'low', 'medium', 'high', 'xhigh', and 'max'.
+model_reasoning_effort = "extreme"
