@@ -2,7 +2,7 @@
 
 This repo contains the files and four configuration mistakes shown in the Shipped Tonight video about Codex CLI project settings. The demo uses a Python MCP server to count the words in a sample meeting note.
 
-Video: VIDEO_URL
+Video: https://youtu.be/pLdVOGcYdnM
 
 ## Files
 
